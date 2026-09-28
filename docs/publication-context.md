@@ -47,3 +47,15 @@ The cover names a presenter and contains an unfinished continuation marker. This
 - [ ] Update [citation guidance](../CITATION.md), [BibTeX](../references.bib), and README together.
 
 Until then, cite the repository or manuscript as a project report with incomplete bibliographic metadata.
+
+## Updating the repository when the paper is published
+
+Once a publisher chapter record is available:
+
+1. Verify the title and complete author list against the manuscript, and record the chapter URL, DOI, publication date, and pages.
+2. Update the README's Research paper block with the verified publication status, a DOI badge linking to the chapter DOI, and a direct publisher link.
+3. Replace the provisional BibTeX with the publisher's chapter citation, update `CITATION.md`, and add `CITATION.cff` with confirmed attribution.
+4. Keep the manuscript download clearly labeled by version. Add a PDF only when that version can be shared.
+5. Record the source and verification date here and in the evidence register.
+
+A scheduled book release date does not automatically change the paper's status. Update it after checking the chapter record.

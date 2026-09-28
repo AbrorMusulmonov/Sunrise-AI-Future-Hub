@@ -6,7 +6,27 @@ Research documentation for an AI-supported approach to academia–industry colla
 
 **Status:** research documentation · conceptual framework · prototypes described in the manuscript
 
-[Read the manuscript](SUNRISE_ARTICLE.docx) · [Research overview](docs/research-overview.md) · [Publication context](docs/publication-context.md) · [Roadmap](ROADMAP.md)
+[Research paper](#research-paper) · [Research overview](docs/research-overview.md) · [Publication context](docs/publication-context.md) · [Roadmap](ROADMAP.md)
+
+## Research paper
+
+[![Manuscript available](https://img.shields.io/badge/Manuscript-Available-2563eb)](SUNRISE_ARTICLE.docx)
+[![Citation metadata provisional](https://img.shields.io/badge/Citation-Provisional-64748b)](CITATION.md)
+
+> **Bridging the Gap in Academia-Industry Collaborations with Artificial Intelligence**
+>
+> A study of AI-supported academia–industry collaboration through Design Thinking, the Pantheon Model, and two application prototypes.
+>
+> [**Read the manuscript (DOCX)**](SUNRISE_ARTICLE.docx) · [**How to cite**](CITATION.md) · [**BibTeX**](references.bib)
+
+| Publication information | Current record |
+| --- | --- |
+| Manuscript | Project report; cover submission date: 20 June 2025 |
+| Related proceedings | [Information Systems and Design — ICID 2025](https://link.springer.com/book/9783032354655), Springer CCIS 2993 |
+| Proceedings schedule | eBook: 29 September 2026; softcover: 28 October 2026, as listed by the publisher on 28 September 2026 |
+| Paper publication record | Chapter link, DOI, and complete author list awaiting verification |
+
+The proceedings dates refer to the book. The manuscript's inclusion in that volume remains to be confirmed. [Publication sources and status](docs/publication-context.md).
 
 ## Research at a glance
 
@@ -49,12 +69,6 @@ This diagram is a repository summary of the manuscript, not an original study fi
 - The evaluation rubric and facilitation details added here are **proposed repository materials**, not results of the original study.
 
 See the [evidence register](docs/evidence-register.md) for source sections and limits.
-
-## Publication context
-
-The supplied references concern *Information Systems and Design*, the ICID 2025 proceedings in Springer's CCIS series. As checked on **28 September 2026**, the publisher lists an eBook due date of **29 September 2026** and a softcover due date of **28 October 2026**. [Publisher record](https://link.springer.com/book/9783032354655).
-
-The reviewed sources do not establish a chapter-level publication record for this manuscript. Author order, chapter title, pages, and DOI remain to be confirmed. [Source details and publication checklist](docs/publication-context.md).
 
 ## Reading paths
 
