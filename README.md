@@ -1,161 +1,87 @@
-# SUNRISE AI Future Hub — Academia–Industry Collaboration with AI (WIP)
+# SUNRISE AI Future Hub
 
-This repository collects **public, reproducible artifacts** from the *SUNRISE AI Future Hub* joint work on improving **academia–industry collaboration (AIC)** using **Artificial Intelligence (AI)** and a **user-centered Design Thinking approach**.
+### Bridging academia and industry with artificial intelligence
 
-> Status: **Work in progress** — documentation is published first; code, evaluation assets, and reports are added incrementally.
+Research documentation for an AI-supported approach to academia–industry collaboration, developed through Design Thinking. The project explores how to connect research, practical needs, talent, and shared resources.
 
----
+**Status:** research documentation · conceptual framework · prototypes described in the manuscript
 
-## Background & context
+[Read the manuscript](SUNRISE_ARTICLE.docx) · [Research overview](docs/research-overview.md) · [Publication context](docs/publication-context.md) · [Roadmap](ROADMAP.md)
 
-Academia–industry collaborations often fail (or stay shallow) because of:
-- mismatched incentives (long-term research vs short-term business value),
-- weak translation of academic outputs into industry-ready insights,
-- discovery problems (finding the right partners, papers, teams),
-- unclear roles and ownership (IP, responsibilities, “who does what?”).
+## Research at a glance
 
-This project explores how AI can reduce those frictions by:
-1) **structuring collaboration** (roles, resources, networks),
-2) **speeding up knowledge transfer** (paper → actionable insights),
-3) **improving matching** (talent ↔ industry needs),
-4) **testing “agent AI” as a team member** in structured collaboration events.
+The manuscript, *Bridging the Gap in Academia-Industry Collaborations with Artificial Intelligence*, describes the first phase of the SUNRISE AI Future Hub joint research initiative. It identifies the University of Münster, Inha University in Tashkent, and AI Future Hub as participants and gives the project period as October 2024–October 2025. These details describe the manuscript's historical context.
 
----
+The guiding question is how AI can support structured collaboration while addressing research alignment, access to data, and talent development.
 
-## What this repo will contain
+```mermaid
+flowchart LR
+    A["Academia: research and learning"] --> C["Shared collaboration needs"]
+    B["Industry: problems and practical expertise"] --> C
+    C --> D["Design Thinking"]
+    D --> P["Pantheon Model"]
+    D --> I["Research Paper Insight App"]
+    D --> R["Reverse Recruitment App"]
+    P --> E["Proposed evaluation and AI Innovation Jam"]
+    I --> E
+    R --> E
+    E -. "Feedback and refinement" .-> C
+```
 
-### 1) Pantheon Model (conceptual framework)
-A theoretical framework aiming to structure AI-enabled AIC as a system:
-- roles and collaboration logic (including “agent AI”),
-- value & positive impact directions,
-- network & resources components.
+This diagram is a repository summary of the manuscript, not an original study figure.
 
-**Planned artifacts**
-- model diagram(s)
-- short explainer / technical note
-- limitations + refinement notes
-- evaluation rubric (e.g., MECE-style review)
+## Explore the research
 
----
+| Component | Purpose | Available here |
+| --- | --- | --- |
+| [Pantheon Model](docs/pantheon-model.md) | Structure collaboration through Network, Resources, Dual-T, Value, and Positive Impact | Concept explanation, diagram, open questions |
+| [Research Paper Insight App](docs/prototypes.md#research-paper-insight-app) | Translate papers into useful, contextualized insights | Manuscript summary and proposed workflow |
+| [Reverse Recruitment App](docs/prototypes.md#reverse-recruitment-app) | Help companies discover relevant AI talent | Concept, user flow, reported feedback |
+| [AI Innovation Jam](docs/innovation-jam.md) | Explore AI's role in a mixed academic and industry team | Proposed two-day facilitation plan |
+| [Evaluation](evaluation/README.md) | Make future assessments traceable and repeatable | Draft rubric and blank review template |
 
-### 2) Research Paper Insight App (prototype concept)
-A pipeline/product concept that helps bridge academic knowledge to industry by:
-- ingesting research papers,
-- extracting structured insights,
-- validating useful vs non-useful insights,
-- recommending relevant work to users based on profiles,
-- supporting integration into practical applications.
+## What can be verified today?
 
-**Planned artifacts**
-- architecture diagram
-- sample I/O examples (sanitized)
-- evaluation rubric (quality, usefulness, contextual depth, transparency)
-- minimal demo implementation (if publishable)
+- The [original DOCX manuscript](SUNRISE_ARTICLE.docx) is available.
+- The manuscript describes surveys, four expert interviews, and early feedback on the two applications.
+- Public prototype source code, participant-level data, testing logs, and reproducible performance results are **not included**.
+- The Pantheon Model needs further empirical evaluation; the Innovation Jam is a proposal.
+- The evaluation rubric and facilitation details added here are **proposed repository materials**, not results of the original study.
 
----
+See the [evidence register](docs/evidence-register.md) for source sections and limits.
 
-### 3) Reverse Recruitment App (prototype concept)
-A recruiting model where **companies proactively search and reach out** to AI talent
-instead of relying only on traditional applicant-driven flows.
+## Publication context
 
-**Planned artifacts**
-- recruiter dashboard requirements + mock flows
-- matching logic notes (what signals matter, what can be automated)
-- usability findings + iteration notes
-- minimal demo implementation (if publishable)
+The supplied references concern *Information Systems and Design*, the ICID 2025 proceedings in Springer's CCIS series. As checked on **28 September 2026**, the publisher lists an eBook due date of **29 September 2026** and a softcover due date of **28 October 2026**. [Publisher record](https://link.springer.com/book/9783032354655).
 
----
+The reviewed sources do not establish a chapter-level publication record for this manuscript. Author order, chapter title, pages, and DOI remain to be confirmed. [Source details and publication checklist](docs/publication-context.md).
 
-### 4) “AI Innovation Jam” (proposed event format)
-A **two-day** hackathon-like event designed to clarify and test:
-- “agent AI” as an explicit team member (not just a tool),
-- AI-supported problem definition + solution development,
-- collaboration dynamics across academic + industrial participants.
+## Reading paths
 
-**Planned artifacts**
-- event format (agenda, roles, team composition rules)
-- prompt packs and facilitation guide
-- outputs rubric (problem framing quality, solution feasibility, AI role clarity)
-- post-event debrief template
+- **Researchers:** [overview and methodology](docs/research-overview.md) → [model](docs/pantheon-model.md) → [evidence](docs/evidence-register.md) → [evaluation](evaluation/README.md).
+- **Industry collaborators:** [application concepts](docs/prototypes.md) → [Innovation Jam plan](docs/innovation-jam.md).
+- **Contributors:** [roadmap](ROADMAP.md) → [contribution guide](CONTRIBUTING.md).
 
----
+## Repository layout
 
-## Repository structure (planned)
+```text
+.
+├── README.md
+├── SUNRISE_ARTICLE.docx       Original research manuscript
+├── CITATION.md               Citation guidance and metadata gaps
+├── references.bib            Provisional manuscript reference
+├── ROADMAP.md                Deliverables and completion criteria
+├── CONTRIBUTING.md           Contribution guide
+├── docs/                     Research, model, prototypes, publication context
+└── evaluation/               Proposed rubric and blank review template
+```
 
+No installation is needed. Read Markdown on GitHub; download the DOCX to view its original figures and formatting.
 
-If a folder is empty right now, it’s intentional (WIP): this repo is being filled in stages.
+## Citation, reuse, and contact
 
----
+Use the [citation guide](CITATION.md) when referring to the manuscript or repository. A complete manuscript author list has not yet been verified.
 
-## What is available right now?
+The repository has no finalized license. This update does not assign a new license to the manuscript or other research materials; reuse terms remain to be clarified by the rights holders.
 
-- Project overview and scope (docs-first release)
-- Roadmap and planned deliverables (see `ROADMAP.md` once added)
-
----
-
-## How to use this repo (today)
-
-1) Start with `docs/` for the high-level idea, model, and prototype descriptions.
-2) Use `report/` for the formal writeups (when published).
-3) Check `evaluation/` for rubrics and how we plan to measure usefulness/impact.
-4) Later: follow `src/` for runnable demos and pipelines.
-
----
-
-## Principles (what we optimize for)
-
-- **Reproducibility:** clear steps, configs, and notes over “mystery results”.
-- **Transparency:** when AI generates content, the process should be explainable.
-- **Usefulness:** industry-facing outputs must be actionable, not just “summaries”.
-- **Responsible release:** some data/examples may be anonymized or redacted.
-
----
-
-## Roadmap (high level)
-
-**Phase 1 (Docs + clarity)**
-- publish structured documentation for all components
-- publish diagrams + evaluation rubrics
-
-**Phase 2 (Reproducible artifacts)**
-- ship minimal demos (where allowed)
-- add sample inputs/outputs + evaluation sets
-
-**Phase 3 (Validation)**
-- run structured evaluation of Pantheon Model
-- conduct / simulate AI Innovation Jam and document results
-
-> Detailed steps will live in `ROADMAP.md`.
-
----
-
-## Contributing / Collaboration
-
-If you want to contribute:
-- open an issue with a clear proposal (what/why/how),
-- include a minimal example or diagram,
-- keep changes reproducible and documented.
-
----
-
-## Citation
-
-If you reference this work, please cite the repository URL and (when added) the report in `report/`.
-
-A `CITATION.cff` file may be added later to standardize citations.
-
----
-
-## License
-
-License will be finalized once the set of publishable artifacts is confirmed.
-
-(Recommendation: **MIT** for code + a clear note for docs/report licensing.)
-
----
-
-## Contact
-
-Open an issue on GitHub for questions, collaboration proposals, or feedback.
-
+For questions or collaboration proposals, [open an issue](https://github.com/AbrorMusulmonov/sunrise-ai-academia-industry-collaboration/issues).
